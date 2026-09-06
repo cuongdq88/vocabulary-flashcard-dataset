@@ -1,4 +1,7 @@
-# Illustrated English Vocabulary
+<img width="1792" height="592" alt="Image" src="https://github.com/user-attachments/assets/34827c63-f5a1-4f5c-ba2f-f2c46d18babd" />
+
+# Vocabulary Flashcard Dataset
+
 
 A multilingual English vocabulary dataset for flashcards, language-learning apps, vocabulary games, and other educational projects.
 

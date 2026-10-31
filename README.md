@@ -2,7 +2,6 @@
 
 # Vocabulary Flashcard Dataset
 
-
 A multilingual English vocabulary dataset for flashcards, language-learning apps, vocabulary games, and other educational projects.
 
 The vocabulary selection is based on the **Oxford 3000 and 5000** word list. This dataset contains 3,357 entries and is an independently prepared resource.
@@ -24,6 +23,24 @@ Explore **3,357 vocabulary entries** across **A1–C1**, with short English defi
 | B1    |     465 |
 | B2    |     882 |
 | C1    |   1,000 |
+
+## 📚 Oxford 5000 Vocabulary PDFs – Learn with Visual Flashcards
+
+<img width="958" height="382" alt="Image" src="https://github.com/user-attachments/assets/383ce4b3-051b-4ef0-9e7f-8dfe065c2799" />
+
+**Prefer ready-to-use learning materials instead of working with JSON data?**
+
+| Language      | Vocabulary PDF                                                              |
+| ------------- | --------------------------------------------------------------------------- |
+| 🇨🇳 Chinese    | [English–Chinese Vocabulary](https://www.scribd.com/document/1092213173)    |
+| 🇹🇷 Turkish    | [English–Turkish Vocabulary](https://www.scribd.com/document/1092213127)    |
+| 🇯🇵 Japanese   | [English–Japanese Vocabulary](https://www.scribd.com/document/1092213083)   |
+| 🇰🇷 Korean     | [English–Korean Vocabulary](https://www.scribd.com/document/1092210306)     |
+| 🇻🇳 Vietnamese | [English–Vietnamese Vocabulary](https://www.scribd.com/document/1092210285) |
+| 🇪🇸 Spanish    | [English–Spanish Vocabulary](https://www.scribd.com/document/1092210278)    |
+| 🇮🇳 Hindi      | [English–Hindi Vocabulary](https://www.scribd.com/document/1092210257)      |
+| 🇵🇱 Polish     | [English–Polish Vocabulary](https://www.scribd.com/document/1092210231)     |
+| 🇩🇪 German     | [English–German Vocabulary](https://www.scribd.com/document/1092210202)     |
 
 ## Repository structure
 
